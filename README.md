@@ -69,6 +69,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -440,6 +441,7 @@ Contains topicwise list of solved problems.
 ## Strings
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [remove-spaces](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/remove-spaces/) | Basic |
 | [remove-vowels](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/remove-vowels/) | Basic |
 
 ## Program Remove Vowels String
@@ -457,7 +459,13 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [duplicates-in-array](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/duplicates-in-array/) | Basic |
 
+## Remove Spaces From A Given String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [remove-spaces](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/remove-spaces/) | Basic |
+
 <!---GeeksForGeeks Tags End-->
+
 
 
 
@@ -555,6 +563,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Companies Start-->
 # GeeksForGeeks Companies
 
@@ -565,6 +574,7 @@ Contains topicwise list of solved problems.
 | [detect-loop-in-linked-list](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/detect-loop-in-linked-list/) | Medium |
 | [move-all-zeroes-to-end](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/move-all-zeroes-to-end/) | Easy |
 | [prime-number](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/prime-number/) | Easy |
+| [remove-spaces](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/remove-spaces/) | Basic |
 | [second-largest](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/second-largest/) | Easy |
 
 ## Rockstand
@@ -911,6 +921,7 @@ Contains topicwise list of solved problems.
 | [remove-vowels](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/remove-vowels/) | Basic |
 
 <!---GeeksForGeeks Companies End-->
+
 
 
 
