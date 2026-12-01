@@ -70,6 +70,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -102,6 +103,7 @@ Contains topicwise list of solved problems.
 | [duplicates-in-array](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/duplicates-in-array/) | Basic |
 | [duplicates-in-limited-range-array](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/duplicates-in-limited-range-array/) | Easy |
 | [equilibrium-point](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/equilibrium-point/) | Easy |
+| [even-odd-positions](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/even-odd-positions/) | Basic |
 | [first-and-last-in-sorted](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/first-and-last-in-sorted/) | Medium |
 | [indexes-of-subarray-sum](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/indexes-of-subarray-sum/) | Medium |
 | [kadanes-algorithm](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/kadanes-algorithm/) | Medium |
@@ -230,6 +232,7 @@ Contains topicwise list of solved problems.
 | [0odd-or-even](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/0odd-or-even/) | Easy |
 | [0sum-of-natural-numbers](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/0sum-of-natural-numbers/) | Basic |
 | [0sum-of-odd-and-even](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/0sum-of-odd-and-even/) | Basic |
+| [even-odd-positions](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/even-odd-positions/) | Basic |
 | [prime-number](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/prime-number/) | Easy |
 
 ## Cpp Program For Linear Search
@@ -532,7 +535,9 @@ Contains topicwise list of solved problems.
 
 
 
+
 <hr>
+
 
 
 
@@ -651,6 +656,7 @@ Contains topicwise list of solved problems.
 | [alternate-positive-negative](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/alternate-positive-negative/) | Easy |
 | [count-subsets-with-sum](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/count-subsets-with-sum/) | Medium |
 | [equilibrium-point](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/equilibrium-point/) | Easy |
+| [even-odd-positions](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/even-odd-positions/) | Basic |
 | [first-and-last-in-sorted](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/first-and-last-in-sorted/) | Medium |
 | [kadanes-algorithm](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/kadanes-algorithm/) | Medium |
 | [minimize-the-heights](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/minimize-the-heights/) | Medium |
@@ -921,6 +927,7 @@ Contains topicwise list of solved problems.
 | [remove-vowels](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/remove-vowels/) | Basic |
 
 <!---GeeksForGeeks Companies End-->
+
 
 
 
