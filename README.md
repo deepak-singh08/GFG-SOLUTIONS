@@ -71,6 +71,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -444,6 +445,7 @@ Contains topicwise list of solved problems.
 ## Strings
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [convert-string-to-lower-case](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/convert-string-to-lower-case/) | Basic |
 | [remove-spaces](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/remove-spaces/) | Basic |
 | [remove-vowels](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/remove-vowels/) | Basic |
 
@@ -467,7 +469,13 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [remove-spaces](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/remove-spaces/) | Basic |
 
+## Convert String To Lowercase
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [convert-string-to-lower-case](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/convert-string-to-lower-case/) | Basic |
+
 <!---GeeksForGeeks Tags End-->
+
 
 
 
