@@ -72,6 +72,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -446,6 +447,7 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [convert-string-to-lower-case](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/convert-string-to-lower-case/) | Basic |
+| [length-of-string](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/length-of-string/) | Basic |
 | [remove-spaces](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/remove-spaces/) | Basic |
 | [remove-vowels](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/remove-vowels/) | Basic |
 
@@ -474,7 +476,13 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [convert-string-to-lower-case](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/convert-string-to-lower-case/) | Basic |
 
+## Find The Length Of A String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [length-of-string](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/length-of-string/) | Basic |
+
 <!---GeeksForGeeks Tags End-->
+
 
 
 
