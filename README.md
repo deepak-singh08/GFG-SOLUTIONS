@@ -73,6 +73,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -100,6 +101,7 @@ Contains topicwise list of solved problems.
 | [array-leaders](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/array-leaders/) | Easy |
 | [array-or-list-traversal](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/array-or-list-traversal/) | Basic |
 | [array-search](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/array-search/) | Basic |
+| [array-with-all-palindromes](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/array-with-all-palindromes/) | Basic |
 | [count-odd-and-even](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/count-odd-and-even/) | Basic |
 | [count-smaller-in-array](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/count-smaller-in-array/) | Basic |
 | [duplicates-in-array](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/duplicates-in-array/) | Basic |
@@ -482,6 +484,7 @@ Contains topicwise list of solved problems.
 | [length-of-string](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/length-of-string/) | Basic |
 
 <!---GeeksForGeeks Tags End-->
+
 
 
 
