@@ -74,6 +74,7 @@ Contains topicwise list of solved problems.
 
 
 
+
 <!---GeeksForGeeks Tags Start-->
 # GeeksForGeeks Tags
 
@@ -107,6 +108,7 @@ Contains topicwise list of solved problems.
 | [duplicates-in-array](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/duplicates-in-array/) | Basic |
 | [duplicates-in-limited-range-array](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/duplicates-in-limited-range-array/) | Easy |
 | [equilibrium-point](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/equilibrium-point/) | Easy |
+| [even-occurring-elements](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/even-occurring-elements/) | Basic |
 | [even-odd-positions](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/even-odd-positions/) | Basic |
 | [first-and-last-in-sorted](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/first-and-last-in-sorted/) | Medium |
 | [indexes-of-subarray-sum](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/indexes-of-subarray-sum/) | Medium |
@@ -274,6 +276,7 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0odd-or-even](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/0odd-or-even/) | Easy |
+| [even-occurring-elements](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/even-occurring-elements/) | Basic |
 | [missing-and-repeating](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/missing-and-repeating/) | Easy |
 
 ## Find A Repeating And A Missing Number
@@ -484,6 +487,7 @@ Contains topicwise list of solved problems.
 | [length-of-string](https://github.com/deepak-singh08/GFG-SOLUTIONS/tree/main/length-of-string/) | Basic |
 
 <!---GeeksForGeeks Tags End-->
+
 
 
 
